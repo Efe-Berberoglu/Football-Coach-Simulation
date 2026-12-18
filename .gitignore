@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+*.local
+.env*
+*.log
+.drafts/
+# Android build output and the app's signing key (never commit the key)
+android/uretim/
+android/imza/
+android/*.apk
+android/*.idsig
+# Local data pack with real names, only for the user's own PC (M4.5)
+yerel/

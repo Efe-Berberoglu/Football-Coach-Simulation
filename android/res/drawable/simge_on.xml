@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer pitch rectangle (36,28) to (72,80) -->
+    <path
+        android:pathData="M36,28 L72,28 L72,80 L36,80 Z"
+        android:strokeColor="#F2B84B"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+
+    <!-- Halfway line -->
+    <path
+        android:pathData="M36,54 L72,54"
+        android:strokeColor="#F2B84B"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+
+    <!-- Centre circle, radius 7 around (54,54) -->
+    <path
+        android:pathData="M47,54 A7,7 0 1,1 61,54 A7,7 0 1,1 47,54 Z"
+        android:strokeColor="#F2B84B"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+
+    <!-- Top goal box -->
+    <path
+        android:pathData="M46,28 L46,35 L62,35 L62,28"
+        android:strokeColor="#F2B84B"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+
+    <!-- Bottom goal box -->
+    <path
+        android:pathData="M46,80 L46,73 L62,73 L62,80"
+        android:strokeColor="#F2B84B"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+
+    <!-- Filled centre spot, radius 1.6 around (54,54) -->
+    <path
+        android:fillColor="#F2B84B"
+        android:pathData="M52.4,54 A1.6,1.6 0 1,1 55.6,54 A1.6,1.6 0 1,1 52.4,54 Z" />
+</vector>

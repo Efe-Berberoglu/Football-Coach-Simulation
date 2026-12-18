@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zemin">#101820</color>
+    <string name="ad">Teknik Direktör</string>
+
+    <style name="Tema" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/zemin</item>
+        <item name="android:statusBarColor">@color/zemin</item>
+        <item name="android:navigationBarColor">@color/zemin</item>
+        <item name="android:colorAccent">#F2B84B</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
